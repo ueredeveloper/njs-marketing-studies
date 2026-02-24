@@ -35,5 +35,14 @@ Após clonar a estrutura, é obrigatório realizar as seguintes alterações par
 *   **WhatsApp:** Altere o número/link do botão de suporte para o seu WhatsApp.
 *   **Segurança (SSL):** Certifique-se de que o certificado SSL está ativo na Hostinger (cadeado ao lado da URL). A página clonada é apenas uma ponte; o pagamento seguro ocorre no ambiente da Hotmart.
 
+## 4. Considerações de Longo Prazo e Riscos
+
+Embora a clonagem seja uma estratégia poderosa, é importante estar ciente dos seguintes pontos para garantir a sustentabilidade:
+
+*   **Manutenção:** A página clonada é uma cópia estática. Se o produtor atualizar a página de vendas original (preço, vídeo, depoimentos), sua página ficará desatualizada. É sua responsabilidade verificar e aplicar as atualizações periodicamente.
+*   **Termos de Afiliação:** Verifique sempre as regras do produtor. Alguns podem proibir explicitamente a clonagem da página de vendas. Ignorar isso pode levar à perda da afiliação.
+*   **Dependência do CSS/Estilo (Método B):** Ao usar o `outerHTML`, sua página pode "quebrar" visualmente se o produtor alterar os arquivos de estilo (CSS) no servidor de origem. O método de importar o arquivo `.json` (Método A) é mais robusto contra isso.
+*   **Custo Recorrente:** Lembre-se que hospedagem e domínio são custos anuais. Embora baixos na Hostinger, eles existem e devem ser considerados no cálculo do seu ROI (Retorno Sobre Investimento).
+
 ---
 *Fonte: Aula Youtube - https://www.youtube.com/watch?v=zAq1ZeQupvY*

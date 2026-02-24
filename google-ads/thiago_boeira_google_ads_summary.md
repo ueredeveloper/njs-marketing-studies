@@ -28,6 +28,7 @@ O sucesso da campanha depende fundamentalmente da escolha correta do produto na 
     *   Isso permite maior controle sobre o tráfego.
     *   Evita a concorrência de URL no leilão do Google.
     *   Permite a instalação de marcadores de conversão (Pixel) de forma mais eficiente.
+*   **Importante:** O Google Ads não "incentiva" a clonagem, mas a prática é uma estratégia válida para contornar a limitação de exibir apenas um anúncio por domínio de destino na página de resultados. A prioridade do Google é a experiência do usuário e a transparência, o que uma página clonada corretamente oferece.
 
 ---
 *Fonte: Aula Thiago Boeira - https://www.youtube.com/watch?v=OXkFKnYJDq4*
